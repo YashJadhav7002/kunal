@@ -1,0 +1,2 @@
+git remote add origin <github repo origin>
+git push origin main
